@@ -1,4 +1,4 @@
-streamlit~=1.38.0
-pandas~=2.2.3
+streamlit>=1.38,<1.63
+pandas~=3.0.5
 databricks-sql-connector
 requests
